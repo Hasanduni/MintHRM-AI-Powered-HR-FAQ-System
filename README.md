@@ -34,7 +34,7 @@ organisational information.
 
 ### Language Model Response Generation
 
-![Model Output](screenshots/model-output.webp)
+![Model Output](Screenshots/model-output.webp)
 
 ## Disclaimer
 
