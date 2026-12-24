@@ -30,7 +30,7 @@ organisational information.
 
 ### Company Identification Interface
 
-![MintHRM Interface](screenshots/minthrm-interface.webp)
+![MintHRM Interface]([screenshots/minthrm-interface.webp](https://github.com/Hasanduni/MintHRM-AI-Powered-HR-FAQ-System/blob/main/Screenshots/minthrm-interface.webp))
 
 ### Language Model Response Generation
 
